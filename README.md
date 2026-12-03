@@ -1,3 +1,7 @@
+  <img width="1280" height="719" alt="Skärmbild 2026-12-03 202505_0000" src="https://github.com/user-attachments/assets/1e0641cf-1338-4673-934f-3c9e961053a7" />
+  <img width="1280" height="719" alt="Skärmbild 2026-12-03 202439_0000" src="https://github.com/user-attachments/assets/1f0f4ec6-208d-45bc-9512-bee7d0023e94" />
+
+
 Add "tex_christmas" to your recourses map.
 Add "ensure tex_christmas" to your server.cfg and restart your server.
 The christmas tree can be relocated in config.
